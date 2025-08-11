@@ -1,0 +1,6 @@
+zenv/
+__pycache__/
+node_modules/
+build/
+
+logs.log
